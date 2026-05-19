@@ -1,0 +1,56 @@
+{
+  "blocks": [
+    {
+      "lines": [
+        {
+          "text": "20 6",
+          "bounding_box": {"left": 0.44, "top": 0.08, "right": 0.56, "bottom": 0.15},
+          "elements": [
+            {"text": "20", "bounding_box": {"left": 0.45, "top": 0.08, "right": 0.49, "bottom": 0.15}, "confidence": 0.99},
+            {"text": "6", "bounding_box": {"left": 0.52, "top": 0.08, "right": 0.54, "bottom": 0.15}, "confidence": 0.99}
+          ]
+        },
+        {
+          "text": "ОБОРОНА (CT)",
+          "bounding_box": {"left": 0.09, "top": 0.15, "right": 0.29, "bottom": 0.20},
+          "elements": [
+            {"text": "ОБОРОНА", "bounding_box": {"left": 0.09, "top": 0.15, "right": 0.19, "bottom": 0.20}, "confidence": 0.97},
+            {"text": "(CT)", "bounding_box": {"left": 0.20, "top": 0.15, "right": 0.29, "bottom": 0.20}, "confidence": 0.96}
+          ]
+        },
+        {
+          "text": "АТАКА (T)",
+          "bounding_box": {"left": 0.74, "top": 0.15, "right": 0.89, "bottom": 0.20},
+          "elements": [
+            {"text": "АТАКА", "bounding_box": {"left": 0.74, "top": 0.15, "right": 0.82, "bottom": 0.20}, "confidence": 0.97},
+            {"text": "(T)", "bounding_box": {"left": 0.83, "top": 0.15, "right": 0.89, "bottom": 0.20}, "confidence": 0.96}
+          ]
+        },
+        {
+          "text": "SoloCT 20 4 8 560 32",
+          "bounding_box": {"left": 0.07, "top": 0.25, "right": 0.39, "bottom": 0.31},
+          "elements": [
+            {"text": "SoloCT", "bounding_box": {"left": 0.11, "top": 0.25, "right": 0.20, "bottom": 0.31}, "confidence": 0.97},
+            {"text": "20", "bounding_box": {"left": 0.23, "top": 0.25, "right": 0.26, "bottom": 0.31}, "confidence": 0.96},
+            {"text": "4", "bounding_box": {"left": 0.28, "top": 0.25, "right": 0.30, "bottom": 0.31}, "confidence": 0.95},
+            {"text": "8", "bounding_box": {"left": 0.32, "top": 0.25, "right": 0.34, "bottom": 0.31}, "confidence": 0.95},
+            {"text": "560", "bounding_box": {"left": 0.35, "top": 0.25, "right": 0.38, "bottom": 0.31}, "confidence": 0.94},
+            {"text": "32", "bounding_box": {"left": 0.39, "top": 0.25, "right": 0.42, "bottom": 0.31}, "confidence": 0.94}
+          ]
+        },
+        {
+          "text": "SoloT 6 1 20 190 58",
+          "bounding_box": {"left": 0.61, "top": 0.25, "right": 0.93, "bottom": 0.31},
+          "elements": [
+            {"text": "SoloT", "bounding_box": {"left": 0.61, "top": 0.25, "right": 0.69, "bottom": 0.31}, "confidence": 0.96},
+            {"text": "6", "bounding_box": {"left": 0.72, "top": 0.25, "right": 0.74, "bottom": 0.31}, "confidence": 0.95},
+            {"text": "1", "bounding_box": {"left": 0.77, "top": 0.25, "right": 0.79, "bottom": 0.31}, "confidence": 0.94},
+            {"text": "20", "bounding_box": {"left": 0.81, "top": 0.25, "right": 0.84, "bottom": 0.31}, "confidence": 0.94},
+            {"text": "190", "bounding_box": {"left": 0.85, "top": 0.25, "right": 0.88, "bottom": 0.31}, "confidence": 0.93},
+            {"text": "58", "bounding_box": {"left": 0.90, "top": 0.25, "right": 0.93, "bottom": 0.31}, "confidence": 0.93}
+          ]
+        }
+      ]
+    }
+  ]
+}

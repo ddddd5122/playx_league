@@ -1,0 +1,138 @@
+{
+  "blocks": [
+    {
+      "lines": [
+        {
+          "text": "13 11",
+          "bounding_box": {"left": 0.44, "top": 0.08, "right": 0.56, "bottom": 0.15},
+          "elements": [
+            {"text": "13", "bounding_box": {"left": 0.45, "top": 0.08, "right": 0.49, "bottom": 0.15}, "confidence": 0.99},
+            {"text": "11", "bounding_box": {"left": 0.51, "top": 0.08, "right": 0.55, "bottom": 0.15}, "confidence": 0.99}
+          ]
+        },
+        {
+          "text": "СПЕЦНАЗ",
+          "bounding_box": {"left": 0.10, "top": 0.15, "right": 0.27, "bottom": 0.20},
+          "elements": [
+            {"text": "СПЕЦНАЗ", "bounding_box": {"left": 0.10, "top": 0.15, "right": 0.27, "bottom": 0.20}, "confidence": 0.97}
+          ]
+        },
+        {
+          "text": "ТЕРРОРИСТЫ",
+          "bounding_box": {"left": 0.73, "top": 0.15, "right": 0.91, "bottom": 0.20},
+          "elements": [
+            {"text": "ТЕРРОРИСТЫ", "bounding_box": {"left": 0.73, "top": 0.15, "right": 0.91, "bottom": 0.20}, "confidence": 0.97}
+          ]
+        },
+        {
+          "text": "Alpha 18 4 11 420 35",
+          "bounding_box": {"left": 0.07, "top": 0.25, "right": 0.39, "bottom": 0.31},
+          "elements": [
+            {"text": "Alpha", "bounding_box": {"left": 0.11, "top": 0.25, "right": 0.18, "bottom": 0.31}, "confidence": 0.97},
+            {"text": "18", "bounding_box": {"left": 0.22, "top": 0.25, "right": 0.25, "bottom": 0.31}, "confidence": 0.96},
+            {"text": "4", "bounding_box": {"left": 0.27, "top": 0.25, "right": 0.29, "bottom": 0.31}, "confidence": 0.95},
+            {"text": "11", "bounding_box": {"left": 0.31, "top": 0.25, "right": 0.34, "bottom": 0.31}, "confidence": 0.95},
+            {"text": "420", "bounding_box": {"left": 0.35, "top": 0.25, "right": 0.38, "bottom": 0.31}, "confidence": 0.94},
+            {"text": "35", "bounding_box": {"left": 0.39, "top": 0.25, "right": 0.42, "bottom": 0.31}, "confidence": 0.94}
+          ]
+        },
+        {
+          "text": "Bravo 16 3 12 390 42",
+          "bounding_box": {"left": 0.07, "top": 0.32, "right": 0.39, "bottom": 0.38},
+          "elements": [
+            {"text": "Bravo", "bounding_box": {"left": 0.11, "top": 0.32, "right": 0.18, "bottom": 0.38}, "confidence": 0.96},
+            {"text": "16", "bounding_box": {"left": 0.22, "top": 0.32, "right": 0.25, "bottom": 0.38}, "confidence": 0.95},
+            {"text": "3", "bounding_box": {"left": 0.27, "top": 0.32, "right": 0.29, "bottom": 0.38}, "confidence": 0.94},
+            {"text": "12", "bounding_box": {"left": 0.31, "top": 0.32, "right": 0.34, "bottom": 0.38}, "confidence": 0.94},
+            {"text": "390", "bounding_box": {"left": 0.35, "top": 0.32, "right": 0.38, "bottom": 0.38}, "confidence": 0.93},
+            {"text": "42", "bounding_box": {"left": 0.39, "top": 0.32, "right": 0.42, "bottom": 0.38}, "confidence": 0.93}
+          ]
+        },
+        {
+          "text": "Charlie 14 2 13 350 48",
+          "bounding_box": {"left": 0.07, "top": 0.39, "right": 0.39, "bottom": 0.45},
+          "elements": [
+            {"text": "Charlie", "bounding_box": {"left": 0.11, "top": 0.39, "right": 0.19, "bottom": 0.45}, "confidence": 0.96},
+            {"text": "14", "bounding_box": {"left": 0.22, "top": 0.39, "right": 0.25, "bottom": 0.45}, "confidence": 0.95},
+            {"text": "2", "bounding_box": {"left": 0.27, "top": 0.39, "right": 0.29, "bottom": 0.45}, "confidence": 0.94},
+            {"text": "13", "bounding_box": {"left": 0.31, "top": 0.39, "right": 0.34, "bottom": 0.45}, "confidence": 0.94},
+            {"text": "350", "bounding_box": {"left": 0.35, "top": 0.39, "right": 0.38, "bottom": 0.45}, "confidence": 0.93},
+            {"text": "48", "bounding_box": {"left": 0.39, "top": 0.39, "right": 0.42, "bottom": 0.45}, "confidence": 0.93}
+          ]
+        },
+        {
+          "text": "Delta 12 5 14 310 55",
+          "bounding_box": {"left": 0.07, "top": 0.46, "right": 0.39, "bottom": 0.52},
+          "elements": [
+            {"text": "Delta", "bounding_box": {"left": 0.11, "top": 0.46, "right": 0.18, "bottom": 0.52}, "confidence": 0.95},
+            {"text": "12", "bounding_box": {"left": 0.22, "top": 0.46, "right": 0.25, "bottom": 0.52}, "confidence": 0.94},
+            {"text": "5", "bounding_box": {"left": 0.27, "top": 0.46, "right": 0.29, "bottom": 0.52}, "confidence": 0.93},
+            {"text": "14", "bounding_box": {"left": 0.31, "top": 0.46, "right": 0.34, "bottom": 0.52}, "confidence": 0.93},
+            {"text": "310", "bounding_box": {"left": 0.35, "top": 0.46, "right": 0.38, "bottom": 0.52}, "confidence": 0.92},
+            {"text": "55", "bounding_box": {"left": 0.39, "top": 0.46, "right": 0.42, "bottom": 0.52}, "confidence": 0.92}
+          ]
+        },
+        {
+          "text": "Echo 10 6 15 280 61",
+          "bounding_box": {"left": 0.07, "top": 0.53, "right": 0.39, "bottom": 0.59},
+          "elements": [
+            {"text": "Echo", "bounding_box": {"left": 0.11, "top": 0.53, "right": 0.17, "bottom": 0.59}, "confidence": 0.95},
+            {"text": "10", "bounding_box": {"left": 0.22, "top": 0.53, "right": 0.25, "bottom": 0.59}, "confidence": 0.94},
+            {"text": "6", "bounding_box": {"left": 0.27, "top": 0.53, "right": 0.29, "bottom": 0.59}, "confidence": 0.93},
+            {"text": "15", "bounding_box": {"left": 0.31, "top": 0.53, "right": 0.34, "bottom": 0.59}, "confidence": 0.93},
+            {"text": "280", "bounding_box": {"left": 0.35, "top": 0.53, "right": 0.38, "bottom": 0.59}, "confidence": 0.92},
+            {"text": "61", "bounding_box": {"left": 0.39, "top": 0.53, "right": 0.42, "bottom": 0.59}, "confidence": 0.92}
+          ]
+        },
+        {
+          "text": "Tango 17 2 14 410 37",
+          "bounding_box": {"left": 0.61, "top": 0.25, "right": 0.93, "bottom": 0.31},
+          "elements": [
+            {"text": "Tango", "bounding_box": {"left": 0.61, "top": 0.25, "right": 0.68, "bottom": 0.31}, "confidence": 0.96},
+            {"text": "17", "bounding_box": {"left": 0.72, "top": 0.25, "right": 0.75, "bottom": 0.31}, "confidence": 0.95},
+            {"text": "2", "bounding_box": {"left": 0.77, "top": 0.25, "right": 0.79, "bottom": 0.31}, "confidence": 0.94},
+            {"text": "14", "bounding_box": {"left": 0.81, "top": 0.25, "right": 0.84, "bottom": 0.31}, "confidence": 0.94},
+            {"text": "410", "bounding_box": {"left": 0.85, "top": 0.25, "right": 0.88, "bottom": 0.31}, "confidence": 0.93},
+            {"text": "37", "bounding_box": {"left": 0.90, "top": 0.25, "right": 0.93, "bottom": 0.31}, "confidence": 0.93}
+          ]
+        },
+        {
+          "text": "Viper 15 3 15 360 44",
+          "bounding_box": {"left": 0.61, "top": 0.32, "right": 0.93, "bottom": 0.38},
+          "elements": [
+            {"text": "Viper", "bounding_box": {"left": 0.61, "top": 0.32, "right": 0.68, "bottom": 0.38}, "confidence": 0.95},
+            {"text": "15", "bounding_box": {"left": 0.72, "top": 0.32, "right": 0.75, "bottom": 0.38}, "confidence": 0.94},
+            {"text": "3", "bounding_box": {"left": 0.77, "top": 0.32, "right": 0.79, "bottom": 0.38}, "confidence": 0.93},
+            {"text": "15", "bounding_box": {"left": 0.81, "top": 0.32, "right": 0.84, "bottom": 0.38}, "confidence": 0.93},
+            {"text": "360", "bounding_box": {"left": 0.85, "top": 0.32, "right": 0.88, "bottom": 0.38}, "confidence": 0.92},
+            {"text": "44", "bounding_box": {"left": 0.90, "top": 0.32, "right": 0.93, "bottom": 0.38}, "confidence": 0.92}
+          ]
+        },
+        {
+          "text": "Ghost 13 1 16 295 59",
+          "bounding_box": {"left": 0.61, "top": 0.39, "right": 0.93, "bottom": 0.45},
+          "elements": [
+            {"text": "Ghost", "bounding_box": {"left": 0.61, "top": 0.39, "right": 0.68, "bottom": 0.45}, "confidence": 0.95},
+            {"text": "13", "bounding_box": {"left": 0.72, "top": 0.39, "right": 0.75, "bottom": 0.45}, "confidence": 0.94},
+            {"text": "1", "bounding_box": {"left": 0.77, "top": 0.39, "right": 0.79, "bottom": 0.45}, "confidence": 0.93},
+            {"text": "16", "bounding_box": {"left": 0.81, "top": 0.39, "right": 0.84, "bottom": 0.45}, "confidence": 0.93},
+            {"text": "295", "bounding_box": {"left": 0.85, "top": 0.39, "right": 0.88, "bottom": 0.45}, "confidence": 0.92},
+            {"text": "59", "bounding_box": {"left": 0.90, "top": 0.39, "right": 0.93, "bottom": 0.45}, "confidence": 0.92}
+          ]
+        },
+        {
+          "text": "Rogue 9 4 17 250 72",
+          "bounding_box": {"left": 0.61, "top": 0.46, "right": 0.93, "bottom": 0.52},
+          "elements": [
+            {"text": "Rogue", "bounding_box": {"left": 0.61, "top": 0.46, "right": 0.68, "bottom": 0.52}, "confidence": 0.94},
+            {"text": "9", "bounding_box": {"left": 0.72, "top": 0.46, "right": 0.74, "bottom": 0.52}, "confidence": 0.93},
+            {"text": "4", "bounding_box": {"left": 0.77, "top": 0.46, "right": 0.79, "bottom": 0.52}, "confidence": 0.92},
+            {"text": "17", "bounding_box": {"left": 0.81, "top": 0.46, "right": 0.84, "bottom": 0.52}, "confidence": 0.92},
+            {"text": "250", "bounding_box": {"left": 0.85, "top": 0.46, "right": 0.88, "bottom": 0.52}, "confidence": 0.91},
+            {"text": "72", "bounding_box": {"left": 0.90, "top": 0.46, "right": 0.93, "bottom": 0.52}, "confidence": 0.91}
+          ]
+        }
+      ]
+    }
+  ]
+}

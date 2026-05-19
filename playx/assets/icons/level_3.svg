@@ -1,0 +1,14 @@
+﻿<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @font-face {
+        font-family: 'SerpentinWeb';
+        src: url('../fonts/Serpentin%20DG%20Bold%20Italic.woff') format('woff');
+      }
+    </style>
+  </defs>
+  <path d="M50 4 L90 27 L90 73 L50 96 L10 73 L10 27 Z" fill="#111827"/>
+  <path d="M50 12 L82 30 L82 70 L50 88 L18 70 L18 30 Z" fill="none" stroke="#374151" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M50 12 L82 30 L82 70 L50 88 L18 70 L18 30 Z" fill="none" stroke="#22C55E" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="100" stroke-dasharray="30 100"/>
+  <path d="M1564 219q-12 -58 -52.5 -109t-97.5 -80.5t-116 -29.5h-1200l-11 305q59 -67 121 -67h725q38 0 72 27.5t42 66.5l46 215q8 39 -13.5 67.5t-60.5 28.5h-342q-56 0 -100 -19.5t-50 -47.5l79 370q-5 -27 31 -47t90 -20h342q38 0 72 27.5t42 66.5l39 182q9 40 -13 68.5t-60 28.5h-717q-22 0 -48 -9.5t-47.5 -22.5t-35.5 -22.5t-19 -13.5l140 303h1192q60 0 103.5 -30t62.5 -81t7 -110l-64 -301q-13 -59 -53 -109.5t-97 -80t-116 -29.5l-1 -2q60 0 103.5 -30t62.5 -81.5t7 -110.5z" fill="#22C55E" transform="translate(37.0,60) scale(0.015,-0.015)"/>
+</svg>
